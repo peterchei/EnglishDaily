@@ -16,11 +16,12 @@ Scan the QR code below to access the live dashboard on your phone:
 
 ## 📊 Progress Dashboard
 - **Current Focus:** 🇬🇧 London Workplace & Social Idioms
-- **Daily Streak:** 🔥 277 Days
-- **Last Updated:** 2026-12-12
+- **Daily Streak:** 🔥 278 Days
+- **Last Updated:** 2026-12-13
 
 ## 📅 Monthly Lessons
 ### 2026 February
+- **[Dec 13: **Vibe**](lessons/vocabulary_2026-12-13.md)**
 - **[Dec 12: **Anticlimactic**](lessons/vocabulary_2026-12-12.md)**
 - **[Dec 11: **Redacted**](lessons/vocabulary_2026-12-11.md)**
 - **[Dec 10: **Maternity**](lessons/vocabulary_2026-12-10.md)**
