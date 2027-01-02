@@ -16,11 +16,12 @@ Scan the QR code below to access the live dashboard on your phone:
 
 ## 📊 Progress Dashboard
 - **Current Focus:** 🇬🇧 London Workplace & Social Idioms
-- **Daily Streak:** 🔥 297 Days
-- **Last Updated:** 2027-01-01
+- **Daily Streak:** 🔥 298 Days
+- **Last Updated:** 2027-01-02
 
 ## 📅 Monthly Lessons
 ### 2026 February
+- **[Jan 02: **Munition**](lessons/vocabulary_2027-01-02.md)**
 - **[Jan 01: **Price cap**](lessons/vocabulary_2027-01-01.md)**
 - **[Dec 31: **Accolade**](lessons/vocabulary_2026-12-31.md)**
 - **[Dec 30: **Shipyard**](lessons/vocabulary_2026-12-30.md)**
